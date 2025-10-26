@@ -3,6 +3,6 @@ requests
 pandas
 numpy
 plotly
-tensorflow
 scikit-learn
+tensorflow-cpu
 streamlit-autorefresh
